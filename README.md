@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭Triple Level Authentication System<br>☘️I'm learning ML
+🔭Just a dude learning and solving problems<br>☘️
 
 
 ## 🌐 Socials:
